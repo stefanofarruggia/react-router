@@ -11,6 +11,7 @@ import Prodotti from './pages/Prodotti'
 import 'bootstrap/dist/css/bootstrap.css'
 
 import DefaultLayout from './layout/DefaultLayout'
+import DettaglioProdotti from './pages/DettagliProdotti'
 
 
 
@@ -35,6 +36,7 @@ function App() {
             <Route index element={<HomePage />} />
             <Route path='/chisiamo' element={<Chisiamo />} />
             <Route path='/prodotti' element={<Prodotti prodotti={prodotti} />} />
+            <Route path='/prodotti/:id' element={<DettaglioProdotti prodotti={prodotti} />} />
           </Route>
         </Routes>
       </div>
